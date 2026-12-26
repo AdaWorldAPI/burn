@@ -1,0 +1,8 @@
+[toolchain]
+# Bump log (append-only — add a line here, don't rewrite prose elsewhere):
+#   2026-09-05: 1.94.1 -> 1.98.1, joins the workspace-wide 1.98.1 sweep.
+#   2026-09-05: re-added after the upstream resync dropped this file; the
+#               sweep target is unchanged.
+#   2026-12-26: 1.98.1 -> 1.99.0, the minimum of the AdaWorldAPI/ndarray fork.
+channel = "1.99.0"
+components = ["clippy", "rustfmt"]
