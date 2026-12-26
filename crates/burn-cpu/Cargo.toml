@@ -32,9 +32,6 @@ burn-backend = { workspace = true, features = [
     "cubecl-cpu",
 ] }
 cubecl = { workspace = true, features = ["cpu"] }
-# Not used directly: bounds the version `pliron-llvm` resolves to. From 231.0.6 on,
-# `disable-alltargets-init` hides the target functions `pliron-llvm` 0.20.0 imports.
-llvm-sys = ">=231.0.1, <231.0.6"
 
 [package.metadata.docs.rs]
 features = ["doc"]
