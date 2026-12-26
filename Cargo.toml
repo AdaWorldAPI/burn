@@ -145,7 +145,10 @@ half = { version = "2.7.1", features = [
     "serde",
 ], default-features = false }
 macerator = { version = "0.6.0" }
-ndarray = { version = "0.17.2", default-features = false }
+# `AdaWorldAPI/ndarray`: SIMD polyfill and HPC core. `default-features = false`
+# skips its `hpc-extras` umbrella. It sets the workspace's minimum toolchain,
+# see rust-toolchain.toml.
+ndarray = { git = "https://github.com/AdaWorldAPI/ndarray", branch = "master", default-features = false }
 num-traits = { version = "0.2.19", default-features = false, features = [
     "libm",
 ] } # libm is for no_std
